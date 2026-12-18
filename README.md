@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**gaurav-ranjan572/gaurav-ranjan572** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gaurav Ranjan 👋
 
-Here are some ideas to get you started:
+### B.Tech Computer Science and Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Interested in Python Development and AI
+- 🌱 Learning Java, Python and Generative AI
+- 💻 Interested in Software Development and Automation
+- 🚀 Building practical projects to improve my skills
+
+### Technical Skills
+- Python
+- Java
+- Artificial Intelligence
+- Generative AI
+- MySQL
+- REST APIs
+
+### Projects
+- AI-Powered Intelligent Automation System
+- Student Record Management System
+
+### Career Interests
+- Python Developer
+- AI Integration Developer
+- Software Developer
+
+### Connect With Me
+- LinkedIn: Add your LinkedIn URL
+- Email: Add your professional email-
+- gauravranjan554@gmail.com
