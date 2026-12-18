@@ -26,6 +26,5 @@
 - Software Developer
 
 ### Connect With Me
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your professional email-
-- gauravranjan554@gmail.com
+- LinkedIn:https://www.linkedin.com/in/gaurav-ranjan-75035b457
+- Email: gauravranjan554@gmail.com
